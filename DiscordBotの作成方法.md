@@ -6,5 +6,9 @@
 
 3. 次に、左側のリストから「OAuth2」を選択し、`OAuth2 URL Generator`の部分で「Bot」と「applications.commands」を選択してください。
 間違えやすいので注意して選択してください。
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/d248c3c2-6a44-4f01-a5a7-0990cd79d260" />
+
+
 4. その下にある`Bot Permissions`ではText Permissionsの「Send Message」Voice Permissionsの「Connect」を選択してください。
 5. 一番下に出た`Generated URL`のURLをコピーし、Botを入れたいサーバーに追加してください。
