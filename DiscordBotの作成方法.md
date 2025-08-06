@@ -1,6 +1,6 @@
 1. [こちら](https://discord.com/developers/applications)のリンクを開き、画面右上の「New Application」からBotを作成します。
 2. 左側のリストから、「Bot」を選択して真ん中あたりにある項目を画像のように有効にします。
-その際保存するように忘れないでください。
+その際保存するのを忘れないでください。
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/ce3d5410-54fa-41c7-af76-1ba5ae3e950a" />
 
