@@ -1,1 +1,2 @@
-Welcome to the YMM4DiscordTTS wiki!
+# [使い方](https://github.com/Dolphin-kun/YMM4DiscordTTS/wiki/%E4%BD%BF%E3%81%84%E6%96%B9)
+# [スラッシュコマンド](https://github.com/Dolphin-kun/YMM4DiscordTTS/wiki/%E3%82%B9%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
