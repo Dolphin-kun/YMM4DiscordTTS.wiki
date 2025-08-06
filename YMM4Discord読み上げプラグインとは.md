@@ -1,2 +1,0 @@
-# YMM4Discord読み上げプラグインとは
-YMM4上でDiscordの読み上げBotをホストすることができるYMM4プラグインです。
